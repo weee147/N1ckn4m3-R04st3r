@@ -4,6 +4,8 @@ Tell it your most epic embarrassing moment and let Gemini hand you the definitiv
 
 A single `index.html` page: no dependencies, no build step, just plain HTML, CSS and JavaScript.
 
+**Live site:** [https://weee147.github.io/N1ckn4m3-R04st3r/](https://weee147.github.io/N1ckn4m3-R04st3r/)
+
 ## How it works
 
 1. Paste your **Google Gemini API Key** in the field at the top (get a free one at [aistudio.google.com/apikey](https://aistudio.google.com/apikey)).
